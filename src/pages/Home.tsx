@@ -4,7 +4,7 @@ import Hero from '../components/home/Hero';
 import WhoWasLalDed from '../components/about/WhoWasLalDed';
 import AboutAwards from '../components/home/AboutAwards';
 import AwardCategories from '../components/awards/AwardCategories';
-import Awardees from '../components/awards/Awardees';
+// import Awardees from '../components/awards/Awardees';
 import BookLaunch from '../components/home/BookLaunch';
 import AboutAuthor from '../components/home/AboutAuthor';
 import EventInfo from '../components/home/EventInfo';
