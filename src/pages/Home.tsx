@@ -31,8 +31,8 @@ export default function Home() {
         {/* SECTION 4 */}
         <AwardCategories />
         
-        {/* SECTION 5 */}
-        <Awardees />
+        {/* SECTION 5 - Hidden until actual details arrive */}
+        {/* <Awardees /> */}
         
         {/* SECTION 6 */}
         <BookLaunch />
